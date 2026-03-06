@@ -1,0 +1,17 @@
+# Python cache và bytecodes
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+myenv/
+
+# Database dev (nếu db.sqlite3 là file dev, bỏ qua để tránh push dữ liệu nhạy cảm)
+db.sqlite3
+
+# Các file khác thường bỏ qua trong Django
+*.log
+*.pot
+*.pyc
+migrations/__pycache__/
